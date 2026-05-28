@@ -55,8 +55,8 @@ Example response:
 
 ```json
 {
-  "name": "YOUR FULL NAME",
-  "studentId": "YOUR_STUDENT_ID"
+  "name": "Sahan Thiranjaya Devage Don",
+  "studentId": "s222577043"
 }
 ```
 
